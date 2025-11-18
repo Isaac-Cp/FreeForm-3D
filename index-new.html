@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeForm Designer — Intelligent Contact Lens Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles-mvp.css">
+</head>
+<body>
+  <!-- Spline 3D Background -->
+  <div id="spline-bg-container">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.11.4/build/spline-viewer.js"></script>
+    <spline-viewer url="https://prod.spline.design/xbMcPduMZD-Xonc2/scene.splinecode"></spline-viewer>
+  </div>
+
+  <div id="page">
+    <!-- ===== TOP NAVIGATION (Fixed) ===== -->
+    <header class="site-header" role="banner">
+      <div class="logo">
+        <span class="logo-text">FreeForm Designer</span><span class="dot">.</span>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="#about" data-i18n-key="nav.about">About</a>
+        <a href="#how-it-works" data-i18n-key="nav.how">How It Works</a>
+        <a href="#features" data-i18n-key="nav.features">Technology</a>
+        <a href="#contact" data-i18n-key="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="tablist" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="en" aria-selected="true">EN</button>
+          <button class="lang-btn" data-lang="it" aria-selected="false">IT</button>
+        </div>
+        <a href="#start" class="btn btn-cta" data-i18n-key="cta.start">Start Designing</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== 1. HERO SECTION ===== -->
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 data-lang="en">FreeForm Designer has arrived.</h1>
+            <h1 data-lang="it" hidden>FreeForm Designer è arrivato.</h1>
+            
+            <p class="hero-subtext" data-lang="en">
+              The first intelligent system for custom contact lens design—powered by real eye scans and built to empower specialists, not replace them.
+            </p>
+            <p class="hero-subtext" data-lang="it" hidden>
+              Il primo sistema intelligente per la progettazione di lenti a contatto su misura, alimentato da scansioni oculari reali e progettato per potenziare gli specialisti, non per sostituirli.
+            </p>
+
+            <div class="callout" role="note" aria-label="disclaimer" data-lang="en">
+              <strong>Important:</strong> The software does not replace clinical expertise — it empowers specialists by automating routine steps and providing full control where clinical judgment is required.
+            </div>
+            <div class="callout" role="note" aria-label="disclaimer" data-lang="it" hidden>
+              <strong>Importante:</strong> Il software non sostituisce l'esperienza clinica — potenzia gli specialisti automatizzando i passaggi di routine e offrendo il pieno controllo quando il giudizio clinico è necessario.
+            </div>
+
+            <div class="hero-actions">
+              <a href="#start" class="btn btn-primary" id="cta-start" data-i18n-key="cta.start">Start Designing</a>
+            </div>
+
+            <div class="hero-features" data-lang="en">
+              <span class="badge">✓ Custom Lenses</span>
+              <span class="badge">✓ AI-Based Suggestions</span>
+              <span class="badge">✓ Full Manual Control</span>
+            </div>
+            <div class="hero-features" data-lang="it" hidden>
+              <span class="badge">✓ Lenti su misura</span>
+              <span class="badge">✓ Suggerimenti basati su AI</span>
+              <span class="badge">✓ Controllo manuale completo</span>
+            </div>
+          </div>
+
+          <!-- Spline 3D Hero Asset -->
+          <div class="hero-3d-container" aria-label="Interactive 3D scene">
+            <script type="module" src="https://unpkg.com/@splinetool/viewer@1.11.4/build/spline-viewer.js"></script>
+            <spline-viewer url="https://prod.spline.design/TeS71Ifk0QMG3wT9/scene.splinecode"></spline-viewer>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 2. VALUE PROPOSITION CARDS ===== -->
+      <section class="value-cards">
+        <div class="container">
+          <div class="cards-grid">
+            <div class="value-card">
+              <div class="card-icon">🛡️</div>
+              <h3 data-lang="en">Safe + Clinical</h3>
+              <h3 data-lang="it" hidden>Sicuro + Clinico</h3>
+              <p data-lang="en">Based on real eye anatomy</p>
+              <p data-lang="it" hidden>Basato su anatomia oculare reale</p>
+            </div>
+            <div class="value-card">
+              <div class="card-icon">🧠</div>
+              <h3 data-lang="en">AI-Powered</h3>
+              <h3 data-lang="it" hidden>Alimentato da AI</h3>
+              <p data-lang="en">Automates when appropriate</p>
+              <p data-lang="it" hidden>Automatizza quando appropriato</p>
+            </div>
+            <div class="value-card">
+              <div class="card-icon">🎚️</div>
+              <h3 data-lang="en">Always in Control</h3>
+              <h3 data-lang="it" hidden>Sempre sotto controllo</h3>
+              <p data-lang="en">You decide every detail</p>
+              <p data-lang="it" hidden>Tu decidi ogni dettaglio</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 3. ABOUT / FEATURE HIGHLIGHT ===== -->
+      <section class="feature-highlight" id="about">
+        <div class="container">
+          <div class="feature-content">
+            <div class="feature-text">
+              <h2 data-lang="en">Designed for real-world clinical workflow.</h2>
+              <h2 data-lang="it" hidden>Progettato per il flusso di lavoro clinico del mondo reale.</h2>
+              <p data-lang="en">
+                From initial scan to final design, everything happens in seconds—without taking control away from specialists. FreeForm Designer automates routine decisions while keeping clinicians fully informed and in command.
+              </p>
+              <p data-lang="it" hidden>
+                Dalla scansione iniziale al design finale, tutto accade in pochi secondi, senza togliere il controllo agli specialisti. FreeForm Designer automatizza le decisioni di routine mantenendo i clinici pienamente informati e in controllo.
+              </p>
+              <a href="#how-it-works" class="btn btn-tertiary" data-i18n-key="cta.learn">Learn More</a>
+            </div>
+            <div class="feature-image">
+              <div class="image-placeholder" aria-label="Feature illustration"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 4. HOW IT WORKS / STEPS ===== -->
+      <section class="how-it-works" id="how-it-works">
+        <div class="container">
+          <h2 class="section-title" data-lang="en">How it works</h2>
+          <h2 class="section-title" data-lang="it" hidden>Come funziona</h2>
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-icon">📥</div>
+              <h3 data-lang="en">Import Scan</h3>
+              <h3 data-lang="it" hidden>Importa scansione</h3>
+              <p data-lang="en">Upload or connect to scanner</p>
+              <p data-lang="it" hidden>Carica o connetti a uno scanner</p>
+            </div>
+            <div class="step-card">
+              <div class="step-icon">🔬</div>
+              <h3 data-lang="en">Analyze Geometry</h3>
+              <h3 data-lang="it" hidden>Analizza geometria</h3>
+              <p data-lang="en">Automatic geometry extraction</p>
+              <p data-lang="it" hidden>Estrazione geometrica automatica</p>
+            </div>
+            <div class="step-card">
+              <div class="step-icon">💡</div>
+              <h3 data-lang="en">Intelligent Recommendation</h3>
+              <h3 data-lang="it" hidden>Raccomandazione intelligente</h3>
+              <p data-lang="en">AI suggests a personalized design</p>
+              <p data-lang="it" hidden>AI suggerisce un design personalizzato</p>
+            </div>
+            <div class="step-card">
+              <div class="step-icon">✏️</div>
+              <h3 data-lang="en">Full Manual Editing</h3>
+              <h3 data-lang="it" hidden>Editing manuale completo</h3>
+              <p data-lang="en">Fine-tune every parameter</p>
+              <p data-lang="it" hidden>Metti a punto ogni parametro</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 5. TECHNOLOGY / FEATURES SECTION ===== -->
+      <section class="features" id="features">
+        <div class="container">
+          <h2 class="section-title" data-lang="en">Technology & Features</h2>
+          <h2 class="section-title" data-lang="it" hidden>Tecnologia e caratteristiche</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <h3 data-lang="en">Real Eye Scans</h3>
+              <h3 data-lang="it" hidden>Scansioni oculari reali</h3>
+              <p data-lang="en">Based on actual eye geometry for personalized comfort and fit.</p>
+              <p data-lang="it" hidden>Basato sulla geometria reale dell'occhio per comfort e aderenza personalizzati.</p>
+            </div>
+            <div class="feature-card">
+              <h3 data-lang="en">Clinical Data Integration</h3>
+              <h3 data-lang="it" hidden">Integrazione dei dati clinici</h3>
+              <p data-lang="en">Learns from peer-reviewed datasets and clinical outcomes.</p>
+              <p data-lang="it" hidden">Apprende dai dataset sottoposti a revisione paritaria e dai risultati clinici.</p>
+            </div>
+            <div class="feature-card">
+              <h3 data-lang="en">Hybrid Intelligence</h3>
+              <h3 data-lang="it" hidden">Intelligenza ibrida</h3>
+              <p data-lang="en">Combines AI automation with full manual override—always your choice.</p>
+              <p data-lang="it" hidden">Combina l'automazione AI con il controllo manuale completo, sempre tua scelta.</p>
+            </div>
+            <div class="feature-card">
+              <h3 data-lang="en">Fast Iteration</h3>
+              <h3 data-lang="it" hidden">Iterazione veloce</h3>
+              <p data-lang="en">Design refinement in seconds, not hours.</p>
+              <p data-lang="it" hidden">Perfezionamento del design in pochi secondi, non ore.</p>
+            </div>
+            <div class="feature-card">
+              <h3 data-lang="en">Export & Manufacturing</h3>
+              <h3 data-lang="it" hidden">Esporta e produzione</h3>
+              <p data-lang="en">Specs ready for any modern manufacturing system.</p>
+              <p data-lang="it" hidden">Specifiche pronte per qualsiasi sistema di produzione moderno.</p>
+            </div>
+            <div class="feature-card">
+              <h3 data-lang="en">Audit & Compliance</h3>
+              <h3 data-lang="it" hidden">Audit e conformità</h3>
+              <p data-lang="en">Full traceability of every design decision.</p>
+              <p data-lang="it" hidden">Tracciabilità completa di ogni decisione di design.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 6. METRICS / TRUST BLOCK (Optional) ===== -->
+      <section class="metrics">
+        <div class="container">
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-number">1200+</div>
+              <p data-lang="en">Designs Created</p>
+              <p data-lang="it" hidden>Design creati</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-number">150+</div>
+              <p data-lang="en">Clinics Using</p>
+              <p data-lang="it" hidden">Cliniche che utilizzano</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-number">50M+</div>
+              <p data-lang="en">Data Points Processed</p>
+              <p data-lang="it" hidden>Punti dati elaborati</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-number">12</div>
+              <p data-lang="en">AI Models Trained</p>
+              <p data-lang="it" hidden>Modelli AI addestrati</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 7. SECONDARY VISUAL SECTION ===== -->
+      <section class="secondary-visual">
+        <div class="container">
+          <div class="visual-content">
+            <div class="visual-image">
+              <div class="image-placeholder large" aria-label="Precision visualization"></div>
+            </div>
+            <div class="visual-text">
+              <h2 data-lang="en">Precision at every micron.</h2>
+              <h2 data-lang="it" hidden>Precisione ad ogni micron.</h2>
+              <p data-lang="en">Personalization at every step.</p>
+              <p data-lang="it" hidden>Personalizzazione ad ogni passo.</p>
+              <a href="#start" class="btn btn-primary" data-i18n-key="cta.try">Try a Sample Design</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 8. CONTACT / CTA SECTION ===== -->
+      <section class="contact-cta" id="contact" id="start">
+        <div class="container">
+          <h2 data-lang="en">Get started with FreeForm Designer</h2>
+          <h2 data-lang="it" hidden>Inizia con FreeForm Designer</h2>
+          <p data-lang="en">Ready to transform your lens design workflow? Sign up for a demo or early access.</p>
+          <p data-lang="it" hidden>Pronto a trasformare il tuo flusso di lavoro di progettazione delle lenti? Iscriviti per una demo o accesso anticipato.</p>
+          
+          <form class="contact-form" aria-label="Contact form">
+            <div class="form-group">
+              <label for="name" data-lang="en">Full Name</label>
+              <label for="name" data-lang="it" hidden>Nome completo</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email" data-lang="en">Work Email</label>
+              <label for="email" data-lang="it" hidden>Email di lavoro</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message" data-lang="en">Message</label>
+              <label for="message" data-lang="it" hidden>Messaggio</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n-key="cta.submit">Send Request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h4 data-lang="en">About</h4>
+            <h4 data-lang="it" hidden>Chi siamo</h4>
+            <p data-lang="en">FreeForm Designer is the intelligent contact lens design system for clinicians.</p>
+            <p data-lang="it" hidden>FreeForm Designer è il sistema intelligente di progettazione di lenti a contatto per clinici.</p>
+          </div>
+          <div class="footer-column">
+            <h4 data-lang="en">Links</h4>
+            <h4 data-lang="it" hidden>Link</h4>
+            <nav aria-label="Footer navigation">
+              <a href="#about" data-lang="en">About</a>
+              <a href="#about" data-lang="it" hidden>Chi siamo</a>
+              <a href="#how-it-works" data-lang="en">How It Works</a>
+              <a href="#how-it-works" data-lang="it" hidden>Come funziona</a>
+              <a href="#features" data-lang="en">Technology</a>
+              <a href="#features" data-lang="it" hidden>Tecnologia</a>
+              <a href="#contact" data-lang="en">Contact</a>
+              <a href="#contact" data-lang="it" hidden>Contatto</a>
+            </nav>
+          </div>
+          <div class="footer-column">
+            <h4 data-lang="en">Legal</h4>
+            <h4 data-lang="it" hidden>Legale</h4>
+            <a href="#" data-lang="en">Privacy Policy</a>
+            <a href="#" data-lang="it" hidden>Politica sulla privacy</a>
+            <a href="#" data-lang="en">Terms of Service</a>
+            <a href="#" data-lang="it" hidden>Condizioni di servizio</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-lang="en">© <span id="year"></span> FreeForm Designer — All rights reserved.</p>
+          <p data-lang="it" hidden>© <span id="year-it"></span> FreeForm Designer — Tutti i diritti riservati.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/script-mvp.js"></script>
+</body>
+</html>
